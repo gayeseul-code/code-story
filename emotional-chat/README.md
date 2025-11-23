@@ -20,10 +20,3 @@ A simple web application that generates emotionally expressive text based on use
 - **Frontend:** HTML, CSS (via Flask `render_template`)  
 
 ---
-
-## 💻 Installation
-
-1. Clone the repository:
-```bash
-git clone https://github.com/gayesel2005-pixel/emotional-chat.git
-cd emotional-chat
